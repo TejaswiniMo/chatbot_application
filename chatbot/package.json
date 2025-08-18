@@ -9,6 +9,9 @@
     "lint": "eslint .",
     "preview": "vite preview --port 5173"
   },
+  "engines": { 
+    "node": "18.x" 
+  },
   "dependencies": {
     "@apollo/client": "^3.13.9",
     "@nhost/nhost-js": "^3.3.0",
